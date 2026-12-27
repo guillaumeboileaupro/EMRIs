@@ -10,6 +10,8 @@ EMRI source parameter sets, waveform configurations, weighted population data an
 
 `MassPair` validates basic mass ordering and computes a dimensionless mass ratio; this does not establish waveform model validity.
 
+SourcePartition separates detection, resolution and subtraction states. Coherent real-sample residuals and effective contribution counts complement MassPair.
+
 ## Technology
 
 Python; optional native kernels. Linux is the target platform. Software releases are distributed through GitHub Releases and applicable Python and Conda package channels.

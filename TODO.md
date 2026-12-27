@@ -19,3 +19,7 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] **EMRI-05.2 - Develop waveform residual accounting**: Compute ideal and perturbed subtraction with truth/estimate separated; check time-domain closure and PSD/CSD cross terms. No assumption that residuals dominate.
 - [ ] **EMRI-05.3 - Characterize statistical properties**: Measure occupation/effective contribution, non-Gaussianity and stationarity on controlled finite-population and Gaussian fixtures; document sampling uncertainty.
 - [ ] **EMRI-06.1 - Build independent scientific reference comparisons**: Recompute selected public reference spectra, counts and figures from model inputs; report convergence and discrepancies, distinguish encoded references from calculations.
+
+## Current implementation evidence
+
+- EMRI-05.1, EMRI-05.2, EMRI-05.3: SourcePartition separates detection, resolution and subtraction states. Coherent real-sample residuals and effective contribution counts complement MassPair. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.

@@ -20,3 +20,10 @@
 - EMRI-06: Benchmark memory and runtime on representative populations; release synthetic examples and CLI.
 
 Scientific results and performance targets are not established by documentation or contract tests alone.
+
+## Implemented numerical reference and current limitations
+
+- EMRI-05.1: explicit nested source sets, unique identifiers and disjoint partitions are tested on controlled fixtures.
+- EMRI-05.2: exact and imperfect waveform subtraction, noise retention, constructive and destructive interference, grid length and finite values are tested.
+- EMRI-05.3: the participation ratio is tested on equal, dominant and extremely small positive contributions. All-zero contributions are rejected.
+- Limitations: inputs are already aligned real waveforms; this is not an EMRI waveform generator, detection or resolution algorithm, population PSD prediction, PSD/CSD estimator or non-Gaussianity analysis.
