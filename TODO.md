@@ -23,3 +23,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current implementation evidence
 
 - EMRI-05.1, EMRI-05.2, EMRI-05.3: SourcePartition separates detection, resolution and subtraction states. Coherent real-sample residuals and effective contribution counts complement MassPair. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
+
+## Observation and spectral qualification checkpoints
+
+- [ ] Validate a single EMRI waveform against an identified independent model within its spin/eccentricity and termination domain; track source/observer time and mass frames.
+- [ ] Construct a small independently seeded population with explicit rates versus in-band counts, selected and unresolved partitions, and separate, validated LISA response. Check residual closure before interpreting detectability or aggregate background.
