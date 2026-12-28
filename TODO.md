@@ -28,3 +28,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] Validate a single EMRI waveform against an identified independent model within its spin/eccentricity and termination domain; track source/observer time and mass frames.
 - [ ] Construct a small independently seeded population with explicit rates versus in-band counts, selected and unresolved partitions, and separate, validated LISA response. Check residual closure before interpreting detectability or aggregate background.
+
+## Next integrated scientific milestones (2026-12-29)
+
+- [ ] **EMRI-02.2**: Choose and version an independent EMRI waveform backend with explicit Kerr spin, eccentricity, inclination, harmonic truncation and termination domain. Check circular/equatorial limits, phase convergence and source/observer time consistency before projecting; a monochromatic pilot is not an EMRI validation.
+- [ ] **EMRI-04.2 / EMRI-05.4**: Use the forthcoming broadband LISA-TDI adapter for paired isolated/overlapping EMRI injections and independent secondary noise. Record truth/estimate waveforms and residual auto/CSD including cross terms. Compare detectability, joint resolution, subtraction and resulting SGWB separately; evaluate finite-population nonstationarity over orbital segments.
