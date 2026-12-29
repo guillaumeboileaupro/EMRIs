@@ -33,3 +33,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] **EMRI-02.2**: Choose and version an independent EMRI waveform backend with explicit Kerr spin, eccentricity, inclination, harmonic truncation and termination domain. Check circular/equatorial limits, phase convergence and source/observer time consistency before projecting; a monochromatic pilot is not an EMRI validation.
 - [ ] **EMRI-04.2 / EMRI-05.4**: Use the forthcoming broadband LISA-TDI adapter for paired isolated/overlapping EMRI injections and independent secondary noise. Record truth/estimate waveforms and residual auto/CSD including cross terms. Compare detectability, joint resolution, subtraction and resulting SGWB separately; evaluate finite-population nonstationarity over orbital segments.
+
+## Native-first architecture correction
+
+- [ ] **Native production gate**: Implement validated population weighting and residual covariance kernels in Rust; connect C++/GPU waveform libraries through explicit interfaces, preserving separate physical model and subtraction uncertainty. Record owned native API, shared data schema, independent scientific parity, Linux build, parallel CPU and bounded-memory measurements. Qualify CUDA/ROCm and distributed execution by workload; do not close this gate on documentation or Python-only tests.
+- [ ] **Constants and configuration gate**: Audit all physical literals and consume versioned GW-Constants where applicable; retain explicit configuration, reference fixtures and historical parameter sets; test unit and binary64 parity.
