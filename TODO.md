@@ -11,7 +11,7 @@
 
 Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
 
-- [ ] **EMRI-01.1 - Define populations and realizations**: Separate event rate, in-band population, compact-object and massive-black-hole parameters, weighted catalogues and discrete realizations. Test normalization and catalogue schema.
+- [x] **EMRI-01.1 - Define populations and realizations**: Separate event rate, in-band population, compact-object and massive-black-hole parameters, weighted catalogues and discrete realizations. Test normalization and catalogue schema.
 - [ ] **EMRI-02.1 - Compare waveform approximations**: Declare spin, eccentricity, harmonic, duration and termination domains of each adapter; compare independently computed waveforms and convergence.
 - [ ] **EMRI-03.1 - Develop foreground spectra and time realizations**: Compute Omega_GW, strain PSD and characteristic strain with explicit convention, seeds and source/observer frame. Test aggregation and frequency/harmonic convergence.
 - [ ] **EMRI-04.1 - Develop optional LISA observation interface**: Verify single-source response, sampling and SNR with specified instrument/noise models. Compare independent calculation and document approximation limits.

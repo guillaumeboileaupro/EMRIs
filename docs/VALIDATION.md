@@ -27,3 +27,18 @@ Scientific results and performance targets are not established by documentation 
 - EMRI-05.2: exact and imperfect waveform subtraction, noise retention, constructive and destructive interference, grid length and finite values are tested.
 - EMRI-05.3: the participation ratio is tested on equal, dominant and extremely small positive contributions. All-zero contributions are rejected.
 - Limitations: inputs are already aligned real waveforms; this is not an EMRI waveform generator, detection or resolution algorithm, population PSD prediction, PSD/CSD estimator or non-Gaussianity analysis.
+
+## Populations and realizations (EMRI-01.1)
+
+`emris.realizations` separates four quantities: the plunge rate per observer year, the number in band at one time, the number that plunges during an observation and the number present at any time during it. Masses are in the source frame; rates and durations are in the observer frame. The spin is dimensionless, positive for prograde orbits.
+
+| Check | Separate reference |
+| --- | --- |
+| Means | Values calculated by hand for two entries |
+| Realizations | Poisson mean and variance for the three counts, 1,000 seeds, five standard errors |
+| Steady state | The number in band is the same at the start and near the end of the observation |
+| Weights | Splitting an entry keeps all means |
+| Random streams | Results do not depend on the entry order |
+| Schema | JSON round trip; a different frame, weight or field is rejected |
+
+Limits: numerical fixture; steady Poisson population. In-band durations are inputs, because no inspiral model exists here. No published EMRI rate is used or tested.

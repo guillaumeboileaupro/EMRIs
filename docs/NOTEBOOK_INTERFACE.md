@@ -2,7 +2,7 @@
 
 This page lists the EMRIs interfaces that scientific notebooks can use, the evidence available for them and what remains unqualified. Notebooks call these functions; they do not reimplement them.
 
-**There is no EMRI waveform model, population model or detector response in this repository yet.** Notebooks that need them are blocked; see the table of open items.
+**There is no EMRI waveform model, astrophysical population model or detector response in this repository yet.** `emris.realizations` turns supplied rates and durations into numbers and realizations. Notebooks that need them are blocked; see the table of open items.
 
 ## Installation
 
@@ -43,6 +43,7 @@ The sources are constant sinusoids that share six frequencies, so they overlap b
 
 | Interface | Input | Output |
 | --- | --- | --- |
+| `emris.realizations.expected_numbers`, `realize` | `PopulationEntry` values with plunge rates per observer year and in-band durations in yr, observation in yr, seed | Four expected numbers; `Source` list with entry and plunge times. `to_document` and `from_document` give JSON, schema `emris/population/1` |
 | `population.MassPair` | Primary and secondary mass in solar masses | Validated masses and mass ratio |
 | `residuals.partition_sources` | Identifiers of all, detected, resolved and subtracted sources | Four disjoint states |
 | `residuals.residual_samples` | True and estimated waveforms and noise on one real sample grid | noise + sum(truth) - sum(estimates) |
@@ -56,7 +57,7 @@ The evidence level is **numerical fixture**. The noise is white, the estimation 
 
 | Open item | Consequence for notebooks |
 | --- | --- |
-| EMRI-01.1, population contract | No event rate, in-band population, mass, spin or weight schema is available |
+| EMRI-01, astrophysical rates | Rates, masses, spins and in-band durations must be supplied; no published population is included |
 | EMRI-02.1, EMRI-02.2, waveform backend | No waveform, eccentricity, inclination, harmonic or termination domain is qualified |
 | EMRI-03.1, foreground spectra | No Omega_GW, strain PSD or characteristic strain is provided |
 | EMRI-04.1, EMRI-04.2, LISA observation | No response, TDI projection or instrument SNR is provided |
