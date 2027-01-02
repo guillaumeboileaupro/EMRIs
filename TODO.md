@@ -12,7 +12,7 @@
 Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
 
 - [x] **EMRI-01.1 - Define populations and realizations**: Separate event rate, in-band population, compact-object and massive-black-hole parameters, weighted catalogues and discrete realizations. Test normalization and catalogue schema.
-- [ ] **EMRI-02.1 - Compare waveform approximations**: Declare spin, eccentricity, harmonic, duration and termination domains of each adapter; compare independently computed waveforms and convergence.
+- [x] **EMRI-02.1 - Compare waveform approximations**: Declare spin, eccentricity, harmonic, duration and termination domains of each adapter; compare independently computed waveforms and convergence.
 - [ ] **EMRI-03.1 - Develop foreground spectra and time realizations**: Compute Omega_GW, strain PSD and characteristic strain with explicit convention, seeds and source/observer frame. Test aggregation and frequency/harmonic convergence.
 - [ ] **EMRI-04.1 - Develop optional LISA observation interface**: Verify single-source response, sampling and SNR with specified instrument/noise models. Compare independent calculation and document approximation limits.
 - [ ] **EMRI-05.1 - Separate detection, resolution and subtraction states**: Represent candidate, resolved and subtracted subsets explicitly; validate set inclusion and counts. Use degenerate overlapping-source fixtures rather than assuming high SNR implies resolution.
@@ -23,6 +23,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current implementation evidence
 
 - EMRI-05.1, EMRI-05.2, EMRI-05.3: SourcePartition separates detection, resolution and subtraction states. Coherent real-sample residuals and effective contribution counts complement MassPair. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
+
+- EMRI-02.1: one adapter, for equatorial orbits without spin. Its frequencies, fluxes, waveforms, circular phase evolution and convergence are compared with a separate perturbative calculation. Spin and inclination belong to EMRI-02.2; the phase evolution of an eccentric inspiral is checked only through its fluxes.
 
 ## Observation and spectral qualification checkpoints
 
