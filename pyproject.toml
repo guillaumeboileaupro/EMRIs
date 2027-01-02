@@ -9,5 +9,9 @@ description = "Detector-independent extreme mass-ratio inspiral waveform and pop
 requires-python = ">=3.10"
 license = {text = "GPL-3.0-only"}
 
+[project.optional-dependencies]
+# Waveform backend and its independent reference; the backend needs Python 3.12.
+few = ["fastemriwaveforms==2.2.1.post1", "numpy", "scipy"]
+
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -12,6 +12,8 @@ EMRI source parameter sets, waveform configurations, weighted population data an
 
 SourcePartition separates detection, resolution and subtraction states. Coherent real-sample residuals and effective contribution counts complement MassPair.
 
+`emris.waveforms` generates waveforms of equatorial inspirals without spin through the optional FastEMRIWaveforms backend, inside a declared domain. See [validation](docs/VALIDATION.md). No astrophysical population or detector response exists here yet.
+
 ## Technology
 
 Rust-first production on Linux; independent C++20 scientific and CUDA/ROCm backends where justified. Python is a reference, notebook/CLI interface or framework-specific adapter, not the sole production engine. PyO3 binds Rust and pybind11 binds C++; common versioned data contracts, parallel CPU and distributed Slurm/HTCondor task design are required from the start. No unconditional CUDA dependency or silent backend fallback.
@@ -25,6 +27,7 @@ Implement validated population weighting and residual covariance kernels in Rust
 | [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Planned required integration dependency |
 | [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) | Planned required integration dependency |
 | [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI) | Optional adapter or integration |
+| [FastEMRIWaveforms](https://github.com/BlackHolePerturbationToolkit/FastEMRIWaveforms) | Optional waveform backend, `emris[few]` |
 
 ## Development
 
